@@ -1,27 +1,27 @@
 # 🎬 Smart TMDb Sync
 
 ## 📌 Description
-**Smart TMDb Sync** est un script Bash permettant de **synchroniser automatiquement des films** en fonction de leur note sur [TMDb](https://www.themoviedb.org). Seuls les films ayant une **note supérieure ou égale à 5** sont copiés vers le dossier cible.
+**Smart TMDb Sync** is a Bash script that **automatically synchronizes movies** according to their rating on [TMDb](https://www.themoviedb.org). Only the movies with a **rating greater than or equal to 5** are copied to the target folder.
 
-✅ **Caractéristiques principales** :
-- Recherche de films dans un dossier source.
-- Analyse automatique des notes via l'API TMDb.
-- Filtrage intelligent (ignore les films avec une note < 5 ou inconnue).
-- Copie complète du répertoire du film validé.
-- Gestion d'une liste des films déjà traités pour éviter les doublons.
-- Affichage détaillé du processus avec logs en direct.
+✅ **Main characteristics**:
+- Search of movies in a source folder.
+- Automatic analysis of the ratings through the TMDb API.
+- Smart filtering (ignores the movies with a rating < 5 or unknown).
+- Complete copy of the directory of the validated movie.
+- Management of a list of the movies already processed to avoid duplicates.
+- Detailed display of the process with live logs.
 
 ---
 
 ## 🚀 Installation
-### 1️⃣ **Installer les dépendances** (si non installées) :
+### 1️⃣ **Install the dependencies** (if not installed):
 ```bash
 sudo apt install jq -y  # Pour Debian/Ubuntu
 opkg install jq          # Pour les systèmes basés sur Entware
 ```
 
-### 2️⃣ **Configurer votre clé API TMDb**
-Avant d'exécuter le script, **éditez `smart_tmdb_sync.sh`** et remplacez `XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` par votre clé API TMDb :
+### 2️⃣ **Configure your TMDb API key**
+Before running the script, **edit `smart_tmdb_sync.sh`** and replace `XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` with your TMDb API key:
 ```bash
 nano smart_tmdb_sync.sh
 ```
@@ -29,7 +29,7 @@ nano smart_tmdb_sync.sh
 API_KEY="YOUR_TMDB_API_KEY"
 ```
 
-### 3️⃣ **Lancer le script**
+### 3️⃣ **Run the script**
 ```bash
 bash smart_tmdb_sync.sh
 ```
@@ -37,17 +37,17 @@ bash smart_tmdb_sync.sh
 ---
 
 ## ⚙️ Configuration
-Le script est paramétrable via des variables internes :
-- **`SRC_DIR`** : Répertoire source contenant les films.
-- **`DEST_DIR`** : Répertoire de destination des films validés.
-- **`MIN_RATING`** : Seuil minimal de note pour valider un film (par défaut `5.0`).
-- **`PROCESSED_LIST`** : Fichier contenant la liste des films déjà traités.
+The script can be configured through internal variables:
+- **`SRC_DIR`**: Source directory containing the movies.
+- **`DEST_DIR`**: Destination directory of the validated movies.
+- **`MIN_RATING`**: Minimum rating threshold to validate a movie (default `5.0`).
+- **`PROCESSED_LIST`**: File containing the list of the movies already processed.
 
-Vous pouvez modifier ces valeurs directement dans `smart_tmdb_sync.sh`.
+You can modify these values directly in `smart_tmdb_sync.sh`.
 
 ---
 
-## 📜 Exemples de logs
+## 📜 Examples of logs
 ```
 🔍 Recherche sur TMDb : "Inception (2010)"
 ⭐ Résultat TMDb : "Inception (2010)" - Rating: 8.8
@@ -64,17 +64,17 @@ sending incremental file list
 
 ---
 
-## 📌 Améliorations futures
-- Ajout d'une interface interactive.
-- Support multi-thread pour accélérer la copie.
-- Intégration d'une option pour filtrer par genre.
+## 📌 Future improvements
+- Addition of an interactive interface.
+- Multi-thread support to speed up the copy.
+- Integration of an option to filter by genre.
 
 ---
 
-## 📝 Licence
-**Smart TMDb Sync** est distribué sous licence **MIT**.
+## 📝 License
+**Smart TMDb Sync** is distributed under the **MIT** license.
 
-💡 **Contribuer** : Vous pouvez proposer des améliorations en ouvrant une issue ou un pull request sur GitHub.
+💡 **Contribute**: You can propose improvements by opening an issue or a pull request on GitHub.
 
-🎬 **Développé par [z-server-me](https://github.com/z-server-me)** avec ❤️ pour les cinéphiles et les passionnés d'automatisation.
+🎬 **Developed by [z-server-me](https://github.com/z-server-me)** with ❤️ for movie lovers and automation enthusiasts.
 
